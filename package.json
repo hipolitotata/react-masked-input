@@ -1,0 +1,53 @@
+{
+  "name": "@hipolitotata/react-masked-input",
+  "version": "0.1.0",
+  "description": "A lightweight and flexible masked input component for React.",
+  "keywords": [
+    "react",
+    "masked-input",
+    "input-mask",
+    "typescript",
+    "forms"
+  ],
+  "homepage": "https://github.com/hipolitotata/react-masked-input",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hipolitotata/react-masked-input.git"
+  },
+  "license": "MIT",
+  "author": "Otavio",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean",
+    "dev": "tsup src/index.ts --format esm,cjs --dts --watch",
+    "check": "tsc --noEmit",
+    "prepublishOnly": "pnpm check && pnpm build"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0 || ^19.0.0",
+    "react-dom": "^18.2.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.1",
+    "@types/react-dom": "^19.1.2",
+    "tsup": "^8.5.0",
+    "typescript": "^5.8.3"
+  },
+  "packageManager": "pnpm@10.7.0"
+}
